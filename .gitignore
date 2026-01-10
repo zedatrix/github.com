@@ -1,0 +1,10 @@
+_site/
+private/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/bundle/
+*.gem
+Gemfile.lock
+_plugins/

@@ -1,3 +1,14 @@
 plugins:
   - jekyll-remote-theme
 remote_theme: nrandecker/particle
+safe: false
+plugins_dir: _plugins
+
+twitter_url: https://twitter.com/zedatrix
+github_url: https://github.com/zedatrix
+youtube_url: https://youtube.com/@Zedatrix
+linkedin_url: https://www.linkedin.com/in/ethanpresberg/
+username: Ethan Presberg
+user_title: Husband. Father. Technologist.
+user_description: >
+  Hello! I'm <strong>Ethan Presberg</strong>, husband, father and technology enthusiast with a deep-rooted passion for building solutions and solving business problems. With more than <strong>17 years of experience</strong> in software engineering, sales consulting, and customer solutions.
